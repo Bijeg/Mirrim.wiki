@@ -1,4 +1,5 @@
 This is how to setup the Mirrors based on what type of movement you want.
+
 Rotation:
 This will rotate the mirror clockwise. This will not allow translation of that mirror.
 1. Create the Event.
