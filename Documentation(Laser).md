@@ -24,6 +24,8 @@ Set the following control variables:
 
 Add the common event "LaserGeneratorSetup"
 
+**NOTE: Make sure to set the switch used for "SwitchId" to "OFF" (it may have been used previously)**
+
 ## Receiver Setup
 Set the following control variables:
 * #11 LaserId (the event id of the laser generator we are adding the receiver to)
