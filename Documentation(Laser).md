@@ -1,10 +1,17 @@
 
 
 # Laser generator event
+## Fixed (with switch on/off)
 1.  create event
 2.  select laser generator image
 3.  set "Direction Fix" property check box
 4.  add common event "LaserGenerator"
+
+## Rotatable
+1.  create event
+2.  select laser generator image
+3.  set "Direction Fix" property check box
+4.  add common event "RotatableLaserGenerator"
 
 # Receiver event
 1.  create an event
@@ -22,7 +29,11 @@ Set the following control variables:
 * #13 Laser_direction (numpad direction that the laser generator is facing note)
 * #17 SwitchId (the id of the switch used for tracking the laser generator being on/off)
 
+### Fixed Lasers
 Add the common event "LaserGeneratorSetup"
+
+### Rotatable Lasers
+Add the common event "RotatableLaserGen"
 
 **NOTE: Make sure to set the switch used for "SwitchId" to "OFF" (it may have been used previously)**
 
