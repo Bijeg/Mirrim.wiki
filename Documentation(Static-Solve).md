@@ -3,7 +3,7 @@ This is a general niche of how to make your puzzles static(non-interactable) aft
 Mirrors
 In the event page, make this edit:
 If (Receiver switch is OFF)
-  Mirror Rail/Horizontal/Vertical
+Mirror Rail/Horizontal/Vertical
 
 Laser
 This will need 3 event pages.
@@ -30,6 +30,6 @@ Make sure you build the Lasers as normal for EVERY entrance going into the puzzl
 Portals: Leaving the Solved Room
 Whatever music/se you need
 If (Receiver switch is OFF)
-  LaserGeneratorTeardown
+LaserGeneratorTeardown
 Else:
-  SolvedLaserTeardown
+SolvedLaserTeardown
